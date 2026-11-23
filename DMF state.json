@@ -1,8 +1,8 @@
 {
  "meta": {
-  "time": "2026-11-18 01:48",
+  "time": "2026-11-23 21:07",
   "top": "ASY DMF-6100 Dummy Frame.iam",
-  "git_head": "d45b6f8"
+  "git_head": "c3a18fc"
  },
  "state": {
   "ASY DMF-6100 Dummy Frame.iam/bom/parts_only": true,
@@ -122,12 +122,12 @@
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:2/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:2/suppressed": false,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:2/visible": true,
-  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/T_mm": "[-1085.0, 1200.0, -2210.0]",
+  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/T_mm": "[-615.0, 1200.0, -2210.0]",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/file": "ISO 10799-2 80x40x2 1794933525386.ipt",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/suppressed": false,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:3/visible": true,
-  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:4/T_mm": "[-1085.0, 360.0, -2210.0]",
+  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:4/T_mm": "[-615.0, 540.0, -2210.0]",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:4/file": "ISO 10799-2 80x40x2 1794933525386.ipt",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:4/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 350:4/suppressed": false,
@@ -142,12 +142,12 @@
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:2/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:2/suppressed": false,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:2/visible": true,
-  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/T_mm": "[1085.0, 1130.0, -2370.0]",
+  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/T_mm": "[325.0, 1010.0, -2210.0]",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/file": "ISO 10799-2 80x40x2 1794933525426.ipt",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/suppressed": false,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:3/visible": true,
-  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:4/T_mm": "[1085.0, 480.0, -2370.0]",
+  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:4/T_mm": "[325.0, 540.0, -2210.0]",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:4/file": "ISO 10799-2 80x40x2 1794933525426.ipt",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:4/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 740:4/suppressed": false,
@@ -157,7 +157,7 @@
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:1/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:1/suppressed": false,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:1/visible": true,
-  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:2/T_mm": "[-615.0, 540.0, -2250.0]",
+  "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:2/T_mm": "[-615.0, 540.0, -2210.0]",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:2/file": "ISO 10799-2 80x40x2 1794933524578.ipt",
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:2/grounded": true,
   "Frame 1794394492351.iam/occ/ISO 10799-2 80x40x2 - 760:2/suppressed": false,
@@ -541,12 +541,12 @@
   }
  ],
  "check": {
-  "result": "ok",
+  "result": "FAIL",
   "matched": 0,
-  "extra": 0,
-  "missing": 0,
+  "extra": 5,
+  "missing": 3,
   "broken": 0,
   "plan_done": [],
-  "time": "2026-11-16 09:13"
+  "time": "2026-11-23 21:07"
  }
 }
